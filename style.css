@@ -1,0 +1,20 @@
+#cont {
+    position: fixed;
+    bottom: 1px;
+    right: 3px;
+    cursor: pointer;
+}
+#cont:hover {
+    background-color: rgb(164, 168, 173);
+    border-radius: 7px;
+}
+#inpt, #btn {
+    background-color: rgb(221, 163, 63);
+    border-radius: 10% 30% 30% 30%;
+    border: none;
+    font-size: 90%;
+}
+#inptbtn {
+    position: fixed;
+    bottom: 1px;
+}
